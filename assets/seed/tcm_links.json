@@ -1,0 +1,33 @@
+[
+  {
+    "ref_type": "medication",
+    "ref_id": "albuterol",
+    "tcm_advice_zh": "从中医角度看，沙丁胺醇用于缓解气道痉挛，可能与'肺气不宣'、'痰阻气道'相关。建议配合调理肺气、化痰的中医方法。",
+    "tcm_advice_en": "From a TCM perspective, albuterol addresses bronchospasm which may relate to 'lung qi stagnation' or 'phlegm blocking airways'. Consider complementary TCM approaches for lung qi regulation and phlegm resolution."
+  },
+  {
+    "ref_type": "medication",
+    "ref_id": "aspirin",
+    "tcm_advice_zh": "阿司匹林具有抗炎和抗凝作用，在中医中可能与'活血化瘀'、'清热解毒'的概念相关。",
+    "tcm_advice_en": "Aspirin's anti-inflammatory and anticoagulant effects may relate to TCM concepts of 'activating blood and resolving stasis' and 'clearing heat and toxins'."
+  },
+  {
+    "ref_type": "term",
+    "ref_id": "asthma",
+    "tcm_advice_zh": "哮喘在中医中多与'肺肾两虚'、'痰饮内停'相关。治疗注重补肺益肾、化痰平喘。",
+    "tcm_advice_en": "Asthma in TCM is often related to 'lung and kidney deficiency' and 'phlegm retention'. Treatment focuses on tonifying lung and kidney, resolving phlegm, and calming wheezing."
+  },
+  {
+    "ref_type": "term",
+    "ref_id": "hypertension",
+    "tcm_advice_zh": "高血压在中医中可能与'肝阳上亢'、'肝肾阴虚'相关。治疗注重平肝潜阳、滋补肝肾。",
+    "tcm_advice_en": "Hypertension in TCM may relate to 'liver yang rising' or 'liver-kidney yin deficiency'. Treatment focuses on calming liver yang and nourishing liver-kidney yin."
+  },
+  {
+    "ref_type": "term",
+    "ref_id": "diabetes",
+    "tcm_advice_zh": "糖尿病在中医中多属'消渴'范畴，与'阴虚燥热'、'脾肾两虚'相关。治疗注重滋阴清热、健脾益肾。",
+    "tcm_advice_en": "Diabetes in TCM falls under 'wasting-thirst' syndrome, related to 'yin deficiency with dryness-heat' and 'spleen-kidney deficiency'. Treatment focuses on nourishing yin, clearing heat, and strengthening spleen-kidney."
+  }
+]
+

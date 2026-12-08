@@ -1,0 +1,73 @@
+[
+  {
+    "id": "asthma",
+    "term_en": "Asthma",
+    "term_zh": "哮喘",
+    "definition_en": "A chronic respiratory condition characterized by inflammation and narrowing of the airways, causing difficulty breathing, wheezing, and coughing.",
+    "definition_zh": "一种慢性呼吸系统疾病，特征是气道炎症和狭窄，导致呼吸困难、喘息和咳嗽。"
+  },
+  {
+    "id": "hypertension",
+    "term_en": "Hypertension",
+    "term_zh": "高血压",
+    "definition_en": "High blood pressure, a condition where the force of blood against artery walls is consistently too high, increasing risk of heart disease and stroke.",
+    "definition_zh": "高血压，指血液对动脉壁的压力持续过高的情况，增加心脏病和中风的风险。"
+  },
+  {
+    "id": "diabetes",
+    "term_en": "Diabetes",
+    "term_zh": "糖尿病",
+    "definition_en": "A metabolic disorder characterized by high blood sugar levels due to insufficient insulin production or insulin resistance.",
+    "definition_zh": "一种代谢性疾病，由于胰岛素分泌不足或胰岛素抵抗导致血糖水平升高。"
+  },
+  {
+    "id": "bronchitis",
+    "term_en": "Bronchitis",
+    "term_zh": "支气管炎",
+    "definition_en": "Inflammation of the bronchial tubes that carry air to the lungs, causing coughing, mucus production, and breathing difficulties.",
+    "definition_zh": "将空气输送到肺部的支气管发炎，导致咳嗽、产生粘液和呼吸困难。"
+  },
+  {
+    "id": "pneumonia",
+    "term_en": "Pneumonia",
+    "term_zh": "肺炎",
+    "definition_en": "Infection that inflames air sacs in one or both lungs, which may fill with fluid, causing cough, fever, and difficulty breathing.",
+    "definition_zh": "一个或两个肺部的气囊发炎的感染，可能充满液体，导致咳嗽、发烧和呼吸困难。"
+  },
+  {
+    "id": "arthritis",
+    "term_en": "Arthritis",
+    "term_zh": "关节炎",
+    "definition_en": "Inflammation of one or more joints, causing pain, stiffness, and swelling. Common types include osteoarthritis and rheumatoid arthritis.",
+    "definition_zh": "一个或多个关节的炎症，导致疼痛、僵硬和肿胀。常见类型包括骨关节炎和类风湿性关节炎。"
+  },
+  {
+    "id": "migraine",
+    "term_en": "Migraine",
+    "term_zh": "偏头痛",
+    "definition_en": "A neurological condition characterized by severe, recurring headaches often accompanied by nausea, sensitivity to light and sound.",
+    "definition_zh": "一种神经系统疾病，特征为严重的反复头痛，常伴有恶心、对光和声音敏感。"
+  },
+  {
+    "id": "anemia",
+    "term_en": "Anemia",
+    "term_zh": "贫血",
+    "definition_en": "A condition in which there is a deficiency of red blood cells or hemoglobin, leading to reduced oxygen-carrying capacity of the blood.",
+    "definition_zh": "红细胞或血红蛋白缺乏的疾病，导致血液携氧能力降低。"
+  },
+  {
+    "id": "osteoporosis",
+    "term_en": "Osteoporosis",
+    "term_zh": "骨质疏松症",
+    "definition_en": "A condition characterized by weak, brittle bones due to loss of bone density, increasing the risk of fractures.",
+    "definition_zh": "由于骨密度降低导致骨骼脆弱易碎的疾病，增加骨折风险。"
+  },
+  {
+    "id": "insomnia",
+    "term_en": "Insomnia",
+    "term_zh": "失眠",
+    "definition_en": "A sleep disorder characterized by difficulty falling asleep, staying asleep, or getting restful sleep, leading to daytime fatigue.",
+    "definition_zh": "一种睡眠障碍，特征为难以入睡、保持睡眠或获得安稳睡眠，导致白天疲劳。"
+  }
+]
+

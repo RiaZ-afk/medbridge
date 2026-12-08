@@ -1,0 +1,18 @@
+[
+  { "term_id": "asthma", "synonym": "bronchial asthma" },
+  { "term_id": "asthma", "synonym": "reactive airway disease" },
+  { "term_id": "hypertension", "synonym": "high blood pressure" },
+  { "term_id": "hypertension", "synonym": "HTN" },
+  { "term_id": "diabetes", "synonym": "diabetes mellitus" },
+  { "term_id": "diabetes", "synonym": "DM" },
+  { "term_id": "diabetes", "synonym": "sugar diabetes" },
+  { "term_id": "bronchitis", "synonym": "chest cold" },
+  { "term_id": "pneumonia", "synonym": "lung infection" },
+  { "term_id": "arthritis", "synonym": "joint inflammation" },
+  { "term_id": "migraine", "synonym": "migraine headache" },
+  { "term_id": "anemia", "synonym": "low blood count" },
+  { "term_id": "osteoporosis", "synonym": "brittle bone disease" },
+  { "term_id": "insomnia", "synonym": "sleeplessness" },
+  { "term_id": "insomnia", "synonym": "sleep disorder" }
+]
+
